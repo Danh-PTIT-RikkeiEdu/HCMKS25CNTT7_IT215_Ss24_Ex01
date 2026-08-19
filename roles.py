@@ -1,0 +1,3 @@
+ADMIN = "ADMIN"
+HR = "HR"
+STAFF = "STAFF"
